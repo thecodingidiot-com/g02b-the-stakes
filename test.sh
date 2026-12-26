@@ -8,10 +8,10 @@
 # so the logic layer needs no display, no audio device, and neither
 # library at link time -- same discipline g02a established).
 #
-# Copy this file and fixtures/test-map.txt into your working directory,
-# build with 'make re', then run:
+# Copy this file and fixtures/ into ~/g02b-practice, then run it from
+# your sources in ~/g02b-practice/solution:
 #
-#   bash test.sh
+#   bash ../test.sh
 
 set -o pipefail
 
@@ -100,7 +100,7 @@ fi
 # ── build the SDL2-free logic tester ─────────────────────────────────────────
 
 if [[ ! -f "${FIXTURES}/test-map.txt" ]]; then
-    fail "fixtures/test-map.txt found" "keep the g02b-the-stakes clone alongside your working directory"
+    fail "fixtures/test-map.txt found" "copy fixtures/ from the g02b-the-stakes repo next to test.sh"
     exit 1
 fi
 cp "${FIXTURES}/test-map.txt" "$WORK_DIR/test-map.txt"
