@@ -10,17 +10,24 @@ Companion repository for **g02b — The Stakes** at
 Working through g02b alongside the implementation pages? Build
 `platformer` step by step, then run the tester.
 
-Clone this repository — it carries everything needed, including the
-`libtci/` subdirectory with all library source, the same pattern
-[g02a](https://github.com/thecodingidiot-com/g02a-the-platformer) used:
+You start from
+[g02a](https://github.com/thecodingidiot-com/g02a-the-platformer)'s
+finished code, `libtci/` included. The level and the tester come from this
+repository:
 
 ```bash
-git clone https://github.com/thecodingidiot-com/g02b-the-stakes.git g02b-practice
-cd g02b-practice/solution
-make -C libtci re
-bash gen_assets.sh
-bash gen_audio.sh
-make re
+git clone https://github.com/thecodingidiot-com/g02a-the-platformer.git ~/g02a-repo
+git clone https://github.com/thecodingidiot-com/g02b-the-stakes.git ~/g02b-repo
+mkdir -p ~/g02b-practice/solution
+cp -r ~/g02b-repo/test.sh ~/g02b-repo/fixtures ~/g02b-practice/
+cp -rL ~/g02a-repo/solution/. ~/g02b-practice/solution/
+cd ~/g02b-practice/solution
+```
+
+When your build is complete:
+
+```bash
+cd ~/g02b-practice/solution
 bash ../test.sh
 ```
 
